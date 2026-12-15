@@ -1,4 +1,4 @@
 interface:
   display_name: "Hybrid Coding"
-  short_description: "Coding with GPT-6.2 Sol, Luna, and Astra"
+  short_description: "Coding with GPT-6.3 Astra, Luna, and Sol"
   default_prompt: "Use $hybrid-coding to implement this change, delegate bounded work where it helps, preserve project conventions, and run relevant checks."
