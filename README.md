@@ -10,7 +10,9 @@ Install the [Codex skill](codex/hybrid-coding/SKILL.md) globally with Bun. Run t
 bunx skills add https://github.com/RentnerKev/Hybrid-Coding-Skill/tree/main/codex/hybrid-coding --skill hybrid-coding -g -a codex
 ```
 
-Select **GPT-6.2 Sol** with reasoning **MAX**, then invoke `$hybrid-coding` with your task. GPT-6 Luna HIGH handles discovery and settled mechanical work. GPT-6.2 Sol MEDIUM handles scoped implementation, debugging, and review. Use Sol HIGH/MAX for difficult questions and GPT-6.2 Astra HIGH/MAX for specialist work or a consequential second opinion. [Codex routing and worker guidance](codex/hybrid-coding/references/orchestration.md)
+Select **GPT-6.3 Astra** with reasoning **HIGH**, then invoke `$hybrid-coding` with your task. GPT-6 Luna HIGH handles discovery and settled mechanical work. Astra MEDIUM handles scoped implementation, debugging, and review. Use Astra HIGH for difficult questions and Astra XHIGH/MAX for specialist work or a consequential second opinion. GPT-6.2 Sol MEDIUM covers scopes that need a larger context window. [Codex routing and worker guidance](codex/hybrid-coding/references/orchestration.md)
+
+On ChatGPT plans, OpenAI raised GPT-6.3 Astra usage to three times that of GPT-6.2 Astra, which puts Astra close to GPT-6.2 Sol in plan usage. With credit-based or API billing, Astra costs four times as much as Sol per token, so route routine substantive workers to Sol MEDIUM there. [GPT-6.3 Astra announcement](https://openai.com/index/introducing-gpt-6-3-astra/) · [Codex pricing](https://learn.chatgpt.com/docs/pricing)
 
 ## Claude Code
 
